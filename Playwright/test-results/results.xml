@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="5.400388999999967">
+<testsuite name="sitemap_generator/T4_Verify_that_admin_is_able_to_save_sitemaps.spec.ts" timestamp="2026-02-18T11:05:40.037Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.869" errors="0">
+<testcase name="Verify that admin is able to save the data sitemap data" classname="sitemap_generator/T4_Verify_that_admin_is_able_to_save_sitemaps.spec.ts" time="3.869">
+</testcase>
+</testsuite>
+</testsuites>
